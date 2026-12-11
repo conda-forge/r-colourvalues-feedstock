@@ -3,7 +3,7 @@
 
 package:
   name: r-colourvalues
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7ab45d4405158c1a3be45a55869bce42b9043d75d0d07db5caef91d3065177c9
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
